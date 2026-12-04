@@ -615,7 +615,7 @@ export const DoubleBarreHeader: React.FC<DoubleBarreHeaderProps> = ({
         </div>
       )}
 
-      {/* Modale 3 : Abonnement (7 mai — 15 €/an ou 40 €/an) */}
+      {/* Modale 3 : Abonnement (7 mai — 15 €/an par application) */}
       {activeModal === 'subscription' && (
         <div
           className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75"
@@ -657,16 +657,6 @@ export const DoubleBarreHeader: React.FC<DoubleBarreHeaderProps> = ({
                 <p className="text-[22px] font-bold tabular-nums">15 € / an</p>
                 <p className="text-[13px] text-muted">
                   Accès complet à votre application favorite sur web et mobile.
-                </p>
-              </div>
-              <div
-                className="surface-box rounded-[12px] p-4 space-y-1"
-                style={{ borderColor: '#f59e0b', borderWidth: '2px' }}
-              >
-                <p className="font-bold text-[16px]">Toutes les applis</p>
-                <p className="text-[22px] font-bold tabular-nums">40 € / an</p>
-                <p className="text-[13px] text-muted">
-                  Toute la suite Alphabette + les nouveautés du laboratoire .eu.
                 </p>
               </div>
             </div>
